@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>/* Container spacing */
+#menu-section {
+    padding: 50px 0;
+    background-color: #f8f8f8;
+}
+
+/* Section heading */
+#menu-section h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Cards */
+#menu-section .card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect for cards */
+#menu-section .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Card images */
+#menu-section .card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Card body */
+#menu-section .card-body {
+    padding: 20px;
+}
+
+/* Card title */
+#menu-section .card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* Card text */
+#menu-section .card-text {
+    font-size: 14px;
+    color: #555;
+    min-height: 40px; /* same height for all cards */
+}
+
+/* Price */
+#menu-section .text-danger {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Add to Cart button */
+#menu-section .btn-primary {
+    background-color: #d35400; /* Coffee-like orange */
+    bor
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="logooooooo.jpg" alt="Logo" width="75" height="55" class="d-inline-block align-text-top">
+            Cafe Coffee Day
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link">Home</a></li>
+                <li class="nav-item"><a class="nav-link">Menu</a></li>
+                <li class="nav-item"><a class="nav-link">Specials</a></li>
+                <li class="nav-item"><a class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="ban1.jpeg" width="200px" height="400px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="bAN2.jpeg" width="200px" height="400px" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="logooooooo.jpg" width="200px" height="400px" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+<div class="container mt-5" id="menu-section">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="img1.jpeg" class="card-img-top" alt="Coffee">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Cappuccino</h5>
+                    <p class="card-text">Freshly brewed coffee with milk foam</p>
+                    <p class="text-danger">₹150</p>
+                    <a href="#" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="img2.jpeg" class="card-img-top" alt="Coffee">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Latte</h5>
+                    <p class="card-text">Smooth and creamy coffee</p>
+                    <p class="text-danger">₹160</p>
+                    <a href="#" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="img3.jpeg" class="card-img-top" alt="Snack">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Chocolate Muffin</h5>
+                    <p class="card-text">Delicious chocolate snack</p>
+                    <p class="text-danger">₹80</p>
+                    <a href="#" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="container mt-5" id="special">
+    <h2 class="text-center mb-4">Special Offers</h2>
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card p-3 bg-warning">
+                <h5>Buy 1 Get 1 Free</h5>
+                <p>Cappuccino every Monday</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 bg-warning">
+                <h5>20% Off</h5>
+                <p>On all muffins</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 bg-warning">
+                <h5>Free Delivery</h5>
+                <p>On orders above ₹500</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container mt-5" id="contact">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <input type="text" class="form-control mb-2" placeholder="Your Name">
+            <input type="email" class="form-control mb-2" placeholder="Your Email">
+            <textarea class="form-control mb-2" placeholder="Your Message"></textarea>
+            <button class="btn btn-primary w-100">Send Message</button>
+        </div>
+    </div>
+</div>
+<footer class="bg-dark text-white pt-4 pb-4 mt-5">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact Us</h5>
+                <p class="mb-1">Support@gmail.com</p>
+                <p class="mb-0">1st Floor, BVR Building, Manyatha Tech Park, Bangalore 566456</p>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-md-4 mb-3 text-center">
+                <h5>Subscribe</h5>
+                <div class="d-flex justify-content-center">
+                    <input type="email" class="form-control me-2" placeholder="Enter your email">
+                    <button class="btn btn-primary">Subscribe</button>
+                </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="col-md-4 mb-3 text-md-end text-center">
+                <h5>Follow Us</h5>
+                <a href="#" class="text-white me-2">Instagram</a>
+                <a href="#" class="text-white me-2">Facebook</a>
+                <a href="#" class="text-white">Twitter</a>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-3">
+            ©️ 2026 Cafe Delight | All Rights Reserved
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>?
+''
